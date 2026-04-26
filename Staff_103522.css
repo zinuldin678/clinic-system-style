@@ -1,0 +1,107 @@
+:root{
+    --primary: #ec4343;
+    --secondary: #ce7c25;
+    --accent: #00c814;
+    --accent1:#154580;
+    --danger: #b72826;
+    --red:#dc2626;
+    --light: #f5f5f5;
+    --dark: #212121;
+    --gray:#d7dbdfd2;
+    --orange1:#9470e3;
+    --orange2:#3006d9;
+    --radius: 0.6em;
+    --transition: 0.3s ease;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-size:0.8rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: linear-gradient(var(--gray),var(--light))
+}
+.photo_staff{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1em;
+    margin-top: 1em;
+    padding-bottom:1em ;
+}
+.photo_staff img{
+    width: 13em;
+}
+
+.photo_staff span{
+    color:var(--accent);
+    font-size: large;
+    font-weight: bold;
+}
+.container {
+    display: flex;
+    gap: 1em;
+    padding: 1em;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 25%;
+    background:linear-gradient(var(--gray),var(--secondary));
+    border-radius: 10px;
+    box-shadow: 0 0 10px var(--dark);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background:var(--accent);
+    border: none;
+    color: var(--dark);
+    cursor: pointer;
+    border-radius: var(--radius);
+}
+
+button:hover {
+    background: var(--secondary);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table, th, td {
+    border: 2px solid var(--dark);
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+
+@media (max-width: 800px) {
+    .container{
+        display: flex;
+        align-items: center;
+    }
+    .card{
+        width: 20em;
+    }
+}

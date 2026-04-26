@@ -1,0 +1,56 @@
+:root{
+    --primary: #ec4343;
+    --secondary: #ce7c25;
+    --accent: #00c814;
+    --accent1:#154580;
+    --danger: #b72826;
+    --red:#dc2626;
+    --light: #f5f5f5;
+    --dark: #212121;
+    --gray:#d7dbdfd2;
+    --orange1:#9470e3;
+    --orange2:#3006d9;
+    --radius: 0.6em;
+    --transition: 0.3s ease;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  font-size:0.8rem;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background: linear-gradient(var(--gray),var(--light));
+}
+
+.section_about{
+    padding: 2em;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    background:linear-gradient(var(--gray),var(--light));
+    border-radius: var(--radius);
+    gap: 0.6em;
+    word-spacing: 0.1em;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    font-size:small;
+}
+h2{
+    color: var(--primary);
+}
+.h2_p{
+    color: var(--dark);
+}
+h3{
+    color: var(--primary);
+}
+
+ul h4{
+    color: var(--primary);
+}
+ul li{
+    color: var(--dark);
+}
